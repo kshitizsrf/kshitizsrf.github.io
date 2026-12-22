@@ -6,7 +6,7 @@
 <title>Kshitiz Saraf</title>
 <meta name="description" content="Android developer in Gurugram. Kotlin, Java, Jetpack Compose. Freelancing, previously at Polaris Smart Metering.">
 <meta name="color-scheme" content="light dark">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="stylesheet" href="styles.css?v=4">
 <link rel="icon" href="images/glintbox-icon.png">
 </head>
 <body>
@@ -107,39 +107,44 @@
 <h2 id="projects">Things I've made</h2>
 
 <div class="project">
-  <img class="shot" src="images/pennypages.jpg" alt="Penny Pages store screenshot" width="180" height="320" loading="lazy">
-  <div>
-    <h3><img class="icon" src="images/pennypages-icon.png" alt="" width="24" height="24"> Penny Pages <span class="date">2026</span></h3>
-    <p>
-      An offline expense tracker. I first wrote it in 2023 as a simple XML + SQLite app, then rebuilt
-      it this year from scratch. You add entries with a calculator keypad, set a budget, and can view
-      your month as a bank-passbook style ledger. It has recurring payments, savings goals, a home
-      screen widget and 28 languages.
-    </p>
-    <p class="tech">Kotlin, Compose, multi-module, Hilt, Room, Flow, WorkManager, Glance</p>
-    <p>
-      <a href="https://play.google.com/store/apps/details?id=com.pennypages.app">Play Store</a> ·
-      <a href="https://kshitizsrf.github.io/PennyPages/">Website</a>
-    </p>
+  <h3><img class="icon" src="images/pennypages-icon.png" alt="" width="28" height="28"> Penny Pages <span class="date">2026</span></h3>
+  <p>
+    An offline expense tracker. I first wrote it in 2023 as a simple XML + SQLite app, then rebuilt
+    it this year from scratch. You add entries with a calculator keypad, set a budget, and can view
+    your month as a bank-passbook style ledger. It has recurring payments, savings goals, a home
+    screen widget and 28 languages.
+  </p>
+  <p class="tech">Kotlin, Compose, multi-module, Hilt, Room, Flow, WorkManager, Glance</p>
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.pennypages.app">Play Store</a> ·
+    <a href="https://kshitizsrf.github.io/PennyPages/">Website</a>
+  </p>
+  <div class="shots">
+    <a href="images/pennypages-1.jpg"><img src="images/pennypages-1.jpg" alt="Penny Pages passbook view" width="540" height="960" loading="lazy"></a>
+    <a href="images/pennypages-2.jpg"><img src="images/pennypages-2.jpg" alt="Penny Pages home screen with balance and budget" width="540" height="960" loading="lazy"></a>
+    <a href="images/pennypages-3.jpg"><img src="images/pennypages-3.jpg" alt="Penny Pages spending insights" width="540" height="960" loading="lazy"></a>
   </div>
 </div>
 
 <div class="project">
-  <img class="shot" src="images/glintbox.jpg" alt="Glintbox home screen" width="180" height="399" loading="lazy">
-  <div>
-    <h3><img class="icon" src="images/glintbox-icon.png" alt="" width="24" height="24"> Glintbox <span class="date">2026</span></h3>
-    <p>
-      A status saver for WhatsApp. My first app on the Play Store under my own developer account
-      (Bits4Bytes). It has no internet permission at all. Most of the effort went into storage:
-      Android 11+ doesn't let apps create folders freely, and Play rejects "all files access" for
-      this kind of app, so it walks you through granting one folder via the system picker and falls
-      back to MediaStore until you do.
-    </p>
-    <p class="tech">Kotlin, Compose, SAF, MediaStore, ExoPlayer, WorkManager, DataStore</p>
-    <p>
-      <a href="https://play.google.com/store/apps/details?id=com.glintbox.app">Play Store</a> ·
-      <a href="https://github.com/kshitizsrf/glintbox">Source</a>
-    </p>
+  <h3><img class="icon" src="images/glintbox-icon.png" alt="" width="28" height="28"> Glintbox <span class="date">2026</span></h3>
+  <p>
+    A status saver and maker for WhatsApp, and my first app on the Play Store under my own
+    developer account (Bits4Bytes). Besides saving statuses it can mix photos and videos with a
+    song, edit both, split long videos and turn photos into stickers. It has no internet
+    permission. The hardest part was storage: Android 11+ doesn't let apps create folders freely
+    and Play rejects "all files access" for this kind of app, so it asks for one folder through
+    the system picker and uses MediaStore until you pick one.
+  </p>
+  <p class="tech">Kotlin, Compose, SAF, MediaStore, Media3, ML Kit, WorkManager, DataStore</p>
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.glintbox.app">Play Store</a> ·
+    <a href="https://github.com/kshitizsrf/glintbox">Source</a>
+  </p>
+  <div class="shots">
+    <a href="images/glintbox-1.jpg"><img src="images/glintbox-1.jpg" alt="Glintbox statuses screen" width="540" height="960" loading="lazy"></a>
+    <a href="images/glintbox-2.jpg"><img src="images/glintbox-2.jpg" alt="Status mixer joining photos and videos" width="540" height="960" loading="lazy"></a>
+    <a href="images/glintbox-3.jpg"><img src="images/glintbox-3.jpg" alt="Photo editor" width="540" height="960" loading="lazy"></a>
   </div>
 </div>
 
@@ -158,6 +163,60 @@
     Connects to a host and port over TCP and shows the output in a command-prompt style screen.
   </li>
 </ul>
+
+<h2 id="ai-projects">Built with Claude</h2>
+<p>
+  I made these three with the help of Claude AI. They aren't on the Play Store, so the APKs are here.
+  Android will ask you to allow installs from your browser first.
+</p>
+
+<div class="project">
+  <h3><img class="icon" src="images/honeyboard-icon.svg" alt="" width="28" height="28"> HoneyBoard <span class="date">2026</span></h3>
+  <p>
+    A keyboard where the keys are hexagons that fit together like a honeycomb. It has glide typing,
+    autocorrect, clipboard history and layouts for more than 70 languages. What it learns from your
+    typing stays on the phone.
+  </p>
+  <p class="tech">Kotlin, InputMethodService, custom Canvas view, Compose settings</p>
+  <p><a href="apks/HoneyBoard-1.0.0.apk" download>Download APK</a> <span class="date">1.5 MB, Android 8+</span></p>
+  <div class="shots">
+    <a href="images/honeyboard-1.jpg"><img src="images/honeyboard-1.jpg" alt="Typing on HoneyBoard's hexagonal keys" width="540" height="960" loading="lazy"></a>
+    <a href="images/honeyboard-2.jpg"><img src="images/honeyboard-2.jpg" alt="HoneyBoard themes" width="540" height="960" loading="lazy"></a>
+    <a href="images/honeyboard-3.jpg"><img src="images/honeyboard-3.jpg" alt="HoneyBoard emoji panel" width="540" height="960" loading="lazy"></a>
+  </div>
+</div>
+
+<div class="project">
+  <h3><img class="icon" src="images/syncshot-icon.svg" alt="" width="28" height="28"> SyncShot <span class="date">2026</span></h3>
+  <p>
+    A camera app that takes a photo or video with the front and back cameras together, as
+    picture-in-picture or split screen. Not every phone can run both cameras at once. On those it
+    takes the two photos one after the other, and dual video is off.
+  </p>
+  <p class="tech">Kotlin, Compose, CameraX concurrent camera, DataStore</p>
+  <p><a href="apks/SyncShot-1.0.0.apk" download>Download APK</a> <span class="date">2.3 MB, Android 8+</span></p>
+  <div class="shots">
+    <a href="images/syncshot-1.jpg"><img src="images/syncshot-1.jpg" alt="SyncShot picture-in-picture mode with sample pictures" width="540" height="960" loading="lazy"></a>
+    <a href="images/syncshot-2.jpg"><img src="images/syncshot-2.jpg" alt="SyncShot split mode with sample pictures" width="540" height="960" loading="lazy"></a>
+    <a href="images/syncshot-3.jpg"><img src="images/syncshot-3.jpg" alt="SyncShot settings" width="540" height="960" loading="lazy"></a>
+  </div>
+</div>
+
+<div class="project">
+  <h3><img class="icon" src="images/featherfile-icon.svg" alt="" width="28" height="28"> FeatherFile <span class="date">2026</span></h3>
+  <p>
+    Makes photos, videos and audio files smaller. You can pick a quality or a target size, like
+    under 16 MB for WhatsApp, and strip the location from photos. It has no internet permission,
+    so nothing gets uploaded.
+  </p>
+  <p class="tech">Kotlin, Compose, Media3 Transformer, foreground service</p>
+  <p><a href="apks/FeatherFile-1.0.0.apk" download>Download APK</a> <span class="date">2.1 MB, Android 8+</span></p>
+  <div class="shots">
+    <a href="images/featherfile-1.jpg"><img src="images/featherfile-1.jpg" alt="FeatherFile home screen" width="540" height="960" loading="lazy"></a>
+    <a href="images/featherfile-2.jpg"><img src="images/featherfile-2.jpg" alt="Choosing quality for a photo" width="540" height="960" loading="lazy"></a>
+    <a href="images/featherfile-3.jpg"><img src="images/featherfile-3.jpg" alt="Result after compressing a photo" width="540" height="960" loading="lazy"></a>
+  </div>
+</div>
 
 <h2>Skills</h2>
 <p>
